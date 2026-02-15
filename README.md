@@ -430,7 +430,7 @@ MIT License - see LICENSE file for details
 For questions or feedback:
 
 - GitHub Issues: [Create an issue](https://github.com/yourusername/advanced-rag-system/issues)
-- Email: your.email@example.com
+- Email: ashishuike8@gmail.com
 
 ---
 
