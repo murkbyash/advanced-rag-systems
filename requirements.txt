@@ -1,0 +1,42 @@
+# Core
+fastapi==0.115.12
+uvicorn[standard]==0.34.3
+pydantic==2.11.7
+pydantic-settings==2.9.1
+python-multipart==0.0.20
+
+# LangChain
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-core==0.3.61
+langsmith<0.4,>=0.1.17
+
+# LLM
+mistralai==1.12.2
+
+# Embeddings
+sentence-transformers==2.7.0
+
+# Vector DB
+chromadb==0.6.3
+rank-bm25==0.2.2
+
+# Documents
+pypdf==6.7.0
+python-docx==1.2.0
+openpyxl==3.1.5
+pandas==2.2.3
+markdown==3.8
+
+# Cache
+fakeredis==2.33.0
+
+# Frontend
+streamlit==1.45.1
+
+# Utils
+python-dotenv==1.2.1
+requests==2.32.5
+tqdm==4.67.3
+aiofiles==25.1.0
+typing-extensions==4.15.0
